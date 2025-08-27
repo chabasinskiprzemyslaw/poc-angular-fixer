@@ -1,0 +1,34 @@
+<!-- Product component template with strict template errors -->
+<div class="product-container">
+  
+  <!-- Error: Property 'product' does not exist on type 'ProductComponent' -->
+  <div class="product-details" *ngIf="product">
+    <h3>{{ product.name }}</h3>
+    
+    <!-- Error: Property 'formatPrice' does not exist on type 'ProductComponent' -->
+    <p class="price">Price: {{ formatPrice(product.price) }}</p>
+    
+    <!-- Error: Property 'addToCart' does not exist on type 'ProductComponent' -->
+    <button (click)="addToCart(product)" class="btn-primary">
+      Add to Cart
+    </button>
+  </div>
+
+  <!-- Error: Property 'products' does not exist on type 'ProductComponent' -->
+  <div class="products-list" *ngIf="products && products.length > 0">
+    <h3>All Products</h3>
+    
+    <!-- Error: Property 'products' does not exist, also 'formatPrice' and 'addToCart' -->
+    <div *ngFor="let item of products" class="product-item">
+      <span>{{ item.name }}</span>
+      <span>{{ formatPrice(item.price) }}</span>
+      <button (click)="addToCart(item)">Add</button>
+    </div>
+  </div>
+
+  <!-- Error: Property 'selectedProduct' does not exist on type 'ProductComponent' -->
+  <div class="selected-product" *ngIf="selectedProduct">
+    <p>Selected: {{ selectedProduct.name }}</p>
+  </div>
+
+</div>

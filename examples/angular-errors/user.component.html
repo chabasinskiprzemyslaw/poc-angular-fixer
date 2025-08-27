@@ -1,0 +1,19 @@
+<!-- This template has strict template errors -->
+<div class="user-card">
+  <h2>User Profile</h2>
+  
+  <!-- Error: Property 'userName' does not exist on type 'UserComponent' -->
+  <p>Name: {{ userName }}</p>
+  
+  <!-- Error: Property 'userAge' does not exist on type 'UserComponent' -->
+  <p>Age: {{ userAge }}</p>
+  
+  <!-- Error: Property 'isActive' does not exist on type 'UserComponent' -->
+  <p>Status: {{ isActive ? 'Active' : 'Inactive' }}</p>
+  
+  <!-- Error: Property 'getUserInfo' does not exist on type 'UserComponent' -->
+  <p>Info: {{ getUserInfo() }}</p>
+  
+  <!-- Error: Property 'email' does not exist on type 'UserComponent' -->
+  <button (click)="sendEmail(email)">Send Email</button>
+</div>
